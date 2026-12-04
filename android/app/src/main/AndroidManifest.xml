@@ -42,5 +42,5 @@
                 android:foregroundServiceType="mediaPlayback"
                 android:exported="false" />
     </application>
-    <uses-sdk android:minSdkVersion="23" tools:overrideLibrary="com.pravera.flutter_foreground_task.service.ForegroundService" />
+    <uses-sdk tools:overrideLibrary="com.pravera.flutter_foreground_task.service.ForegroundService" />
 </manifest>

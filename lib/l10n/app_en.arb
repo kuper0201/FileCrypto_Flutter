@@ -1,0 +1,141 @@
+{
+  "@@locale": "en",
+  "appTitle": "FileCrypto",
+  "navEncrypt": "Encrypt",
+  "navDecrypt": "Decrypt",
+  "encryptTitle": "Encrypt Files",
+  "decryptTitle": "Decrypt Files",
+  "encryptSubtitle": "ChaCha20-Poly1305 AEAD · PBKDF2",
+  "decryptSubtitle": "Verify integrity & restore files",
+  "actionEncrypt": "Encrypt",
+  "actionDecrypt": "Decrypt",
+  "addFiles": "Add",
+  "clearAll": "Clear",
+  "cancel": "Cancel",
+  "done": "Done",
+  "undo": "Undo",
+  "openFolder": "Open Folder",
+  "emptyEncryptTitle": "Select files to encrypt",
+  "emptyDecryptTitle": "Select .chacha files to decrypt",
+  "emptyDesktopSubtitle": "Click here or drag & drop files to begin",
+  "emptyMobileSubtitle": "Tap here or the + button to choose files",
+  "dropOverlayLabel": "Drop files here",
+  "fileCount": "{count, plural, =1{1 file} other{{count} files}}",
+  "@fileCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "nonChachaWarning": "{count, plural, =1{1 file does not end with .chacha} other{{count} files do not end with .chacha}}",
+  "@nonChachaWarning": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "fileRemoved": "Removed {fileName}",
+  "@fileRemoved": {
+    "placeholders": {
+      "fileName": {
+        "type": "String"
+      }
+    }
+  },
+  "foldersSkipped": "{count, plural, =1{1 folder was skipped (files only)} other{{count} folders were skipped (files only)}}",
+  "@foldersSkipped": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "pleaseAddFilesFirst": "Please add at least one file first",
+  "enterPasswordTitle": "Enter Password",
+  "setPasswordTitle": "Set Encryption Password",
+  "passwordLabel": "Password",
+  "confirmPasswordLabel": "Confirm Password",
+  "encryptPasswordHint": "Enter a strong password",
+  "decryptPasswordHint": "Enter the decryption password",
+  "confirmPasswordHint": "Re-enter password",
+  "passwordEmptyError": "Please enter a password",
+  "passwordMismatchError": "Passwords do not match",
+  "passwordStrengthWeak": "Weak",
+  "passwordStrengthFair": "Fair",
+  "passwordStrengthStrong": "Strong",
+  "selectedFilesHint": "{count, plural, =1{1 file selected} other{{count} files selected}}",
+  "@selectedFilesHint": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "encryptingProgress": "Encrypting ({current} / {total})",
+  "@encryptingProgress": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "decryptingProgress": "Decrypting ({current} / {total})",
+  "@decryptingProgress": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "foregroundProcessing": "Processing files...",
+  "resultSuccessTitle": "All Done",
+  "resultPartialTitle": "Completed with Errors",
+  "resultFailedTitle": "Operation Failed",
+  "encryptedSummary": "{count, plural, =1{1 file encrypted successfully.} other{{count} files encrypted successfully.}}",
+  "@encryptedSummary": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "decryptedSummary": "{count, plural, =1{1 file decrypted successfully.} other{{count} files decrypted successfully.}}",
+  "@decryptedSummary": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "failedSummary": "{count, plural, =1{1 file failed and remains in your list.} other{{count} files failed and remain in your list.}}",
+  "@failedSummary": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "legacyFormatNotice": "Legacy v2.0.1 format detected and decrypted cleanly.",
+  "savedToLabel": "Saved to",
+  "errorWrongPassword": "Wrong password or corrupted file",
+  "errorInvalidFile": "Not a valid encrypted file",
+  "errorStorageCancelled": "Output folder selection was cancelled",
+  "errorGeneric": "Failed to process file",
+  "themeSystemTooltip": "Theme: System",
+  "themeLightTooltip": "Theme: Light",
+  "themeDarkTooltip": "Theme: Dark",
+  "languageTooltip": "Language",
+  "languageSystem": "System default",
+  "languageEnglish": "English",
+  "languageKorean": "한국어",
+  "removeFileTooltip": "Remove file",
+  "encryptedBadge": "ENCRYPTED"
+}
